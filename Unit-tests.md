@@ -9,7 +9,7 @@ In fact, I think that is not good idea do unit test for pieces of code which nee
 
    junit 
 
-## Others
+## Quality measure
 
  Pit Mutacion testing https://pitest.org/
 This tool generate a report with the information of unit tests quality.
