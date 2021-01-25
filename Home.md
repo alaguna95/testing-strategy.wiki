@@ -6,6 +6,8 @@ https://martinfowler.com/testing/
 
 https://blog.koalite.com/
 
+https://www.ministryoftesting.com/
+
 3 tipos de test
 
 unitarios, integracion, aceptación
