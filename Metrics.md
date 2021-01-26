@@ -1,0 +1,1 @@
+It's important to have metrics to know if the tests are useful.
