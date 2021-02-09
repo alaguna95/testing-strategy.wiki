@@ -9,8 +9,7 @@ https://medium.com/@henrickkakutalua/dont-use-transactional-in-tests-65b857f63a4
 
 In conclusion, the real solution to recover the lazy collecion in intregation test is add in test configuration file the property --> spring.jpa.properties.hibernate.enable_lazy_load_no_trans=true
 
-https://www.baeldung.com/hibernate-lazy-loading-workaround
 https://stackoverflow.com/questions/21574236/how-to-fix-org-hibernate-lazyinitializationexception-could-not-initialize-prox
+https://www.baeldung.com/hibernate-lazy-loading-workaround
 
-
-Question --> will spring.jpa.properties.hibernate.enable_lazy_load_no_trans be added to configuration production file ? 
+Question --> Should spring.jpa.properties.hibernate.enable_lazy_load_no_trans be added to configuration production file ? 
