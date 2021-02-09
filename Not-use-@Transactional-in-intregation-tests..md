@@ -1,14 +1,16 @@
-In integration tests, there are a problem which provoque "org.hibernate.LazyInitializationException - could not initialize proxy - no Session". This case happens when acces to lazy collection. In stackoverflow suggest to use @Transactional to avoid this error, using this label fix the error because @transactional open new session.
+In integration tests, there are a problem which provoque "org.hibernate.LazyInitializationException - could not initialize proxy - no Session". This case happens when acces to lazy collection. In stackoverflow suggests to use @Transactional to avoid this error because @transactional open new session.
 
 https://stackoverflow.com/questions/19813492/getting-lazyinitializationexception-on-junit-test-case
 https://stackoverflow.com/questions/18314281/org-hibernate-lazyinitializationexception-could-not-initialize-proxy-no-sessio
 
-But this is dangerous because the code id executing in a transactional way when the produccion code is not transactional. In the next example demostre that false positives could apperead in you add transactional label to the test suite.
+But this is dangerous because the code id executing in a transactional way when the produccion code is not transactional. In the next example demostre that false positives could apperead if transactional label is added to the test suite.
 
 https://medium.com/@henrickkakutalua/dont-use-transactional-in-tests-65b857f63a4a
 
-The way to recover the lazy collecion in intregation test is add in test configurition file the propertie
+In conclusion, the real solution to recover the lazy collecion in intregation test is add in test configuration file the property --> spring.jpa.properties.hibernate.enable_lazy_load_no_trans=true
 
 https://www.baeldung.com/hibernate-lazy-loading-workaround
-
 https://stackoverflow.com/questions/21574236/how-to-fix-org-hibernate-lazyinitializationexception-could-not-initialize-prox
+
+
+Question --> will spring.jpa.properties.hibernate.enable_lazy_load_no_trans be added to configuration production file ? 
