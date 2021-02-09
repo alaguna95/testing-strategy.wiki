@@ -1,4 +1,4 @@
-In integration tests, there are a problem what provoque hibernate-lazyinitializationexception-could-not-initialize-prox. This case happens when acces to lazy collection. In stackoverflow suggest to use @Transacional to avoid this error 
+In integration tests, there are a problem which provoque "org.hibernate.LazyInitializationException - could not initialize proxy - no Session". This case happens when acces to lazy collection. In stackoverflow suggest to use @Transactional to avoid this error, using this label fix the error because @transactional open new session.
 
 https://stackoverflow.com/questions/19813492/getting-lazyinitializationexception-on-junit-test-case
 https://stackoverflow.com/questions/18314281/org-hibernate-lazyinitializationexception-could-not-initialize-proxy-no-sessio
