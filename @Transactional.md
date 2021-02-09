@@ -3,3 +3,9 @@ https://www.marcobehler.com/2014/06/25/should-my-tests-be-transactional#:~:text=
 https://dev.to/henrykeys/don-t-use-transactional-in-tests-40eb
 
 https://medium.com/@henrickkakutalua/dont-use-transactional-in-tests-65b857f63a4a
+
+
+
+https://www.baeldung.com/hibernate-lazy-loading-workaround
+
+https://stackoverflow.com/questions/21574236/how-to-fix-org-hibernate-lazyinitializationexception-could-not-initialize-prox
