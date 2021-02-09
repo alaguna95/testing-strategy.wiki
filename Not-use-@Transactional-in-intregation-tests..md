@@ -17,4 +17,4 @@ TODO: Question --> Should spring.jpa.properties.hibernate.enable_lazy_load_no_tr
 https://codesoapbox.dev/spring-boot-best-practice-disable-osiv-to-start-receiving-lazyinitializationexception-warnings-again/
 https://stackoverflow.com/questions/25709976/spring-boot-spring-data-how-are-hibernate-sessions-managed
 https://www.baeldung.com/spring-open-session-in-view
-
+https://stackoverflow.com/questions/30549489/what-is-this-spring-jpa-open-in-view-true-property-in-spring-boot
