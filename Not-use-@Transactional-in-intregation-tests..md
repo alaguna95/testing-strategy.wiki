@@ -12,4 +12,9 @@ In conclusion, the real solution to recover the lazy collecion in intregation te
 https://stackoverflow.com/questions/21574236/how-to-fix-org-hibernate-lazyinitializationexception-could-not-initialize-prox
 https://www.baeldung.com/hibernate-lazy-loading-workaround
 
-Question --> Should spring.jpa.properties.hibernate.enable_lazy_load_no_trans be added to configuration production file ? 
+TODO: Question --> Should spring.jpa.properties.hibernate.enable_lazy_load_no_trans be added to configuration production file ? 
+
+https://codesoapbox.dev/spring-boot-best-practice-disable-osiv-to-start-receiving-lazyinitializationexception-warnings-again/
+https://stackoverflow.com/questions/25709976/spring-boot-spring-data-how-are-hibernate-sessions-managed
+https://www.baeldung.com/spring-open-session-in-view
+
