@@ -1,3 +1,14 @@
+Spring-boot by default has active OSIV Anti-Pattern in next threads explain what is it. 
+
+* https://stackoverflow.com/questions/30549489/what-is-this-spring-jpa-open-in-view-true-property-in-spring-boot
+* https://www.baeldung.com/spring-open-session-in-view
+* https://codesoapbox.dev/spring-boot-best-practice-disable-osiv-to-start-receiving-lazyinitializationexception-warnings-again/
+* https://stackoverflow.com/questions/25709976/spring-boot-spring-data-how-are-hibernate-sessions-managed
+
+In my opinion,  you aware of the performance im
+it not necessary to disable OSIV because it could be useful in some cases. And if 
+
+
 In integration tests, there are a problem which provoque "org.hibernate.LazyInitializationException - could not initialize proxy - no Session". This case happens when acces to lazy collection. In stackoverflow suggests to use @Transactional to avoid this error because @transactional open new session.
 
 https://stackoverflow.com/questions/19813492/getting-lazyinitializationexception-on-junit-test-case
@@ -14,7 +25,3 @@ https://www.baeldung.com/hibernate-lazy-loading-workaround
 
 TODO: Question --> Should spring.jpa.properties.hibernate.enable_lazy_load_no_trans be added to configuration production file ? 
 
-https://codesoapbox.dev/spring-boot-best-practice-disable-osiv-to-start-receiving-lazyinitializationexception-warnings-again/
-https://stackoverflow.com/questions/25709976/spring-boot-spring-data-how-are-hibernate-sessions-managed
-https://www.baeldung.com/spring-open-session-in-view
-https://stackoverflow.com/questions/30549489/what-is-this-spring-jpa-open-in-view-true-property-in-spring-boot
