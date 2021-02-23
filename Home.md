@@ -31,3 +31,5 @@ Acceptacion --> Junit 5 --> MockMvc --> TestContainer
 https://kentcdodds.com/blog/write-tests
 
 https://www.baeldung.com/spring-boot-testing
+
+https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html
