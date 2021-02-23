@@ -1,8 +1,18 @@
-1º decision, necesito una base de datos para realizar test de integración
+Integration and acceptance test need a database for running again it.
+
+There are some options. 
+
+1º Have a memory database, I think this have a drawback so important like this database 
 
 https://jimmybogard.com/avoid-in-memory-databases-for-tests/
 
 https://phauer.com/2017/dont-use-in-memory-databases-tests-h2/
+
+2º Running against staying database. No use a good idea because 
+
+
+3º Running again docker image.
+
 
 https://www.youtube.com/watch?v=Xz7LmXkIdUY
 
@@ -20,9 +30,7 @@ https://www.youtube.com/watch?v=-mYJKwrySOw&t=334s
 
 https://www.baeldung.com/spring-boot-testing
 
-https://blog.kirei.io/builder-pattern-y-objectmother-con-kotlin-bd28c43fb60f
 
-https://kentcdodds.com/blog/write-tests
 
 Alternativas para inicializar la base de datos
 
