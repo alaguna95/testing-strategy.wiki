@@ -28,8 +28,6 @@ https://www.testcontainers.org/
 
 https://www.youtube.com/watch?v=-mYJKwrySOw&t=334s
 
-https://www.baeldung.com/spring-boot-testing
-
 
 
 Alternativas para inicializar la base de datos
