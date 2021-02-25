@@ -9,7 +9,7 @@ In my opinion, if you are aware of the importance of performance it´s not neces
 
 So there exist two possible scenarios
 
-### 1º Scenery -- OSIV Anti-Pattern is disable
+### 1º Scenery -- OSIV Anti-Pattern is able
 
 In this case in integration tests appear a problem which is provoked by  "org.hibernate.LazyInitializationException - could not initialize proxy - no Session". This exception is thrown when access to lazy collections without session opened and this happening because this kind of tests jumps the layer that opens the session. StackOverflow suggests using @Transactional to avoid this error because @transactional open a new session.
 
@@ -24,6 +24,11 @@ This property let loaded lazy collections although the session will be not opene
 
 https://stackoverflow.com/questions/21574236/how-to-fix-org-hibernate-lazyinitializationexception-could-not-initialize-prox https://www.baeldung.com/hibernate-lazy-loading-workaround
 
-### 2º Scenery -- OSIV Anti-Pattern is able
+### 2º Scenery -- OSIV Anti-Pattern is disable
 
-In this case it´s likely to disable
+To disable OSIV use the property,
+
+spring.jpa.open-in-view=false
+
+it has to add in the configuration file and in the configuration test file :
+At the moment I didn't found problems for this scenary.
