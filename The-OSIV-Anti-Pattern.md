@@ -18,7 +18,7 @@ In this case in integration tests appear a problem which is provoked by  "org.hi
 
 But this is dangerous because the code id executing in a transactional way when the production code is not transactional. The next example demonstrates that false positives could appear if the transactional label is added to the test suite.
 
-https://medium.com/@henrickkakutalua/dont-use-transactional-in-tests-65b857f63a4a
+* https://medium.com/@henrickkakutalua/dont-use-transactional-in-tests-65b857f63a4a
 
 The real solution to avoid the recovering lazy collection in integration test is add in test configuration file the property --> spring.jpa.properties.hibernate.enable_lazy_load_no_trans=true 
 This property let loaded lazy collections although the session will be not opened
