@@ -4,11 +4,12 @@ https://stackoverflow.com/questions/30549489/what-is-this-spring-jpa-open-in-vie
 https://www.baeldung.com/spring-open-session-in-view
 https://codesoapbox.dev/spring-boot-best-practice-disable-osiv-to-start-receiving-lazyinitializationexception-warnings-again/
 https://stackoverflow.com/questions/25709976/spring-boot-spring-data-how-are-hibernate-sessions-managed
+
 In my opinion, if you are aware of the importance of performance it´s not necessary to disable OSIV because it could be useful in some cases. But I understand the reasons perfectly to disable it and I think that it´s an excellent idea because obligating to think in performance since the beginning.
 
 So there 2 scenarios
 
-1º Scenery -- OSIV Anti-Pattern is disable
+### 1º Scenery -- OSIV Anti-Pattern is disable
 
 In this case in integration tests appear a problem which is provoked by  "org.hibernate.LazyInitializationException - could not initialize proxy - no Session". This exception is thrown when access to lazy collections without session opened and this happening because this kind of tests jumps the layer that opens the session. StackOverflow suggests using @Transactional to avoid this error because @transactional open a new session.
 
@@ -23,6 +24,6 @@ This property let loaded lazy collections although the session will be not opene
 
 https://stackoverflow.com/questions/21574236/how-to-fix-org-hibernate-lazyinitializationexception-could-not-initialize-prox https://www.baeldung.com/hibernate-lazy-loading-workaround
 
-2º Scenery -- OSIV Anti-Pattern is able
+### 2º Scenery -- OSIV Anti-Pattern is able
 
 In this case it´s likely to disable
