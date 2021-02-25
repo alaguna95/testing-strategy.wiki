@@ -14,7 +14,7 @@ unitarios, integracion, aceptación
 
 unitarios --> Probar partes concretas de codigo
 
-integración --> probar integracion entre componentes
+integración --> probar integracion entre componentes, queries
 
 acceptacion --> probar servicios enteros
 
