@@ -7,7 +7,7 @@ https://stackoverflow.com/questions/25709976/spring-boot-spring-data-how-are-hib
 
 In my opinion, if you are aware of the importance of performance it´s not necessary to disable OSIV because it could be useful in some cases. But I understand the reasons perfectly to disable it and I think that it´s an excellent idea because obligating to think in performance since the beginning.
 
-So there 2 scenarios
+So there exist two possible scenarios
 
 ### 1º Scenery -- OSIV Anti-Pattern is disable
 
