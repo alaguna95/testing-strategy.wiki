@@ -8,6 +8,8 @@ https://blog.koalite.com/
 
 https://www.ministryoftesting.com/
 
+https://refactoring.guru/
+
 3 tipos de test
 
 unitarios, integracion, aceptación
