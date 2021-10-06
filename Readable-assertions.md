@@ -1,3 +1,5 @@
+https://stackoverflow.com/questions/12147297/how-do-i-assert-equality-on-two-classes-without-an-equals-method
+
 Between two Strings 
 assertEquals("String1","String2") 
 expected: <String1> but was: <String2>
