@@ -12,6 +12,14 @@ expected: <org.alaguna.testingstrategy.dto.BookTopicOutputDTO@89dce296> but was:
 The message is build with the the toString method of the objects.
 The way to get clear messages it´s overriding the method toString.
 A continuation there a example of assertion between two object that it class has the method toString overriding
+expected: <BookTopicOutputDTO(id=17268dbe-22a7-11ec-9621-0242ac130003, name=Comedy)> but was: <BookTopicOutputDTO(id=17268dbe-22a7-11ec-9621-0242ac130002, name=Historical)>
+
+       // assertEquals(BookTopicDtoObjectMother.comedy(),BookTopicDtoObjectMother.historical());
+
+        assertThat(BookTopicDtoObjectMother.comedy(), samePropertyValuesAs(BookTopicDtoObjectMother.historical()));
+
+Expected: same property values as BookTopicOutputDTO [id: "17268dbe-22a7-11ec-9621-0242ac130002", name: "Historical"]
+     but: id was "17268dbe-22a7-11ec-9621-0242ac130003"
 
 Other option to get readable message is using other library like hamcrest or doing assertion with reflextion instead use equals methods. But the test are slower.
 
